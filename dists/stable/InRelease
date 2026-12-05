@@ -6,6 +6,7 @@ Label: Snake OS
 Suite: stable
 Codename: cobra
 Version: 2.0
+Date: Sat, 05 Dec 2026 09:02:45 GMT
 Architectures: amd64
 Components: main
 Description: Snake OS security repository by Netaford
@@ -17,15 +18,15 @@ SHA256:
  4e5f700c58244f2a73bb03aa77dc78f282944317beab3de8c320afb9f513d1c2 4706 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEguXCKwZK+MJv3kOd7DOji6MHf1YFAmsTzToACgkQ7DOji6MH
-f1Z6jQwAleDLONO1zvu90NSfbznDWqu1UwncZUWkQutePIWTADHuHw7EPwrpzhhR
-WmtK3nnrxVhkfbb+fhzVWt7sMcWbniG3KvBfYDCz8+uhzMaMGHW1DS+FFEjeYy9K
-gtrdgF1Lh1j7dl5KGu7CWUm93iF9FyLefXtb/q/3UN9N7i7RbSYbnm9NOlaesmSy
-svBT/zk9aIA+XGXfsPqEXT4qdgRKS012+XV+VpuzqDc7d7Nz2KQOiCW8h8LiyYuS
-ohMFgW/jqq0Mh5eaTCBsxnxZzLeAfBNsINcWz48l+CeWKDFQS53OzjsItmkQTruo
-ykjIdxTYd6oVhIYcaORM2GKhQA4qZ25OQcwqM1bWJM3AFVv965nBToNgRW2d9kS0
-GtiTMOUQKPD2ttFYR6sS9CW3ICH8K6s/fM80QTiR1t+ZqKAxvLhozEcSN8UDj0fF
-6hYyAM4tpe4qacioYx+dMNR6dPlzeEllWfe10gT1TzkZNvMyT8wli8SfJyhHm6xz
-mI4jnKF2
-=Nf5o
+iQGzBAEBCgAdFiEEguXCKwZK+MJv3kOd7DOji6MHf1YFAmsT0zUACgkQ7DOji6MH
+f1Y+gQwAr82sD0Wrzf6WCvu0pRBZ0rJv6G5vNKU42QJh2ri5wj1z47Z4UTOhl3gy
+HW0bWW1atX76Qpv3Y1RQbPXjYLMENTfEzdW/7mKRVrsj4MQHo1DY47eyFwxCatxE
+P6ZHTu6QzKjfi+uv63meHQdkNbyPmLEL36zkQM5ppVA7nm7trjkUKPJ/jfYoH+lu
+IbcX9nZWqc3aTJ3SNzJEy7NZ1GUfBTXDinNIj4uH/+Zvj8j00jGhEYFjP/IjVAk5
+YqKaEVF57eqLPTF0tEPHY1gQfiXTsrM6Llegn+LklslUBV6lBJkkPtWkjI1hrVcz
+TRHaakZnNhVVn3uAGduIVjmwxNDNElMENBvJ0q+y9CM/3tWabKrXxbdTmC3b0AlL
+dFioPmA2axx8onP9tjRZRy1TUQuxlst60tFsUeBJ0u/JRTf+jmsX6qQIOTvHqjZy
+802RCFepLOfWIIz+sTisI+JixqyxBOL0jslVqKi4V+m7FnFuTcktODRvNnk9GTJH
+R8kaMX+0
+=GVWZ
 -----END PGP SIGNATURE-----
