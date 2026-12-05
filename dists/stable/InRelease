@@ -6,27 +6,27 @@ Label: Snake OS
 Suite: stable
 Codename: cobra
 Version: 2.0
-Date: Sat, 05 Dec 2026 09:02:45 GMT
+Date: Sat, 05 Dec 2026 09:11:14 GMT
 Architectures: amd64
 Components: main
 Description: Snake OS security repository by Netaford
 MD5Sum:
- 7ab8d81ab74d15616d6d5c745c974d1e 14151 main/binary-amd64/Packages
- 9239599766a922da12c60708b2ddbffc 4706 main/binary-amd64/Packages.gz
+ 5d96e2fc5f8f891ee261b8a2cc8ffadb 14102 main/binary-amd64/Packages
+ c94f53a42c8e220aca9ad8c5158fc808 4709 main/binary-amd64/Packages.gz
 SHA256:
- 09124dd7f6bf3281b167d12931fdf4609eea07588745830b7a537f5cafe464e4 14151 main/binary-amd64/Packages
- 4e5f700c58244f2a73bb03aa77dc78f282944317beab3de8c320afb9f513d1c2 4706 main/binary-amd64/Packages.gz
+ bbe351599163d2a925ce493e50e04db26d072fefcf4be0dba14929ae66f3196a 14102 main/binary-amd64/Packages
+ de7c5475535728b1cd4996cca23ef17607cfd69afaf0579b8f71eff3d57866d5 4709 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEguXCKwZK+MJv3kOd7DOji6MHf1YFAmsT0zUACgkQ7DOji6MH
-f1Y+gQwAr82sD0Wrzf6WCvu0pRBZ0rJv6G5vNKU42QJh2ri5wj1z47Z4UTOhl3gy
-HW0bWW1atX76Qpv3Y1RQbPXjYLMENTfEzdW/7mKRVrsj4MQHo1DY47eyFwxCatxE
-P6ZHTu6QzKjfi+uv63meHQdkNbyPmLEL36zkQM5ppVA7nm7trjkUKPJ/jfYoH+lu
-IbcX9nZWqc3aTJ3SNzJEy7NZ1GUfBTXDinNIj4uH/+Zvj8j00jGhEYFjP/IjVAk5
-YqKaEVF57eqLPTF0tEPHY1gQfiXTsrM6Llegn+LklslUBV6lBJkkPtWkjI1hrVcz
-TRHaakZnNhVVn3uAGduIVjmwxNDNElMENBvJ0q+y9CM/3tWabKrXxbdTmC3b0AlL
-dFioPmA2axx8onP9tjRZRy1TUQuxlst60tFsUeBJ0u/JRTf+jmsX6qQIOTvHqjZy
-802RCFepLOfWIIz+sTisI+JixqyxBOL0jslVqKi4V+m7FnFuTcktODRvNnk9GTJH
-R8kaMX+0
-=GVWZ
+iQGzBAEBCgAdFiEEhhl8wA+WdJmE3OcxzrlTYKFAbJEFAmsT1VYACgkQzrlTYKFA
+bJFBFgv+PvW/7jXhbvzLAxeom5p+avLTvJtmGw3XoydWBW1/HB1ezJk/u0srpUjX
+AuPkcXyBsFamTj6yzImke8z48SXlOXKtC41jp4pdVC/iTCCOWnsclWYW511GtB1F
+ICiqvUBdtDXdGANNeNoa7Tv6mrNvp9RiR9ywSrSdu3p++GQRdlU6sKvP9L++X/Sx
+M9xjQJkudZ6+zNeSPPztP+hB7MlUSXh9+OYR0xCiypts81IK6kKkZShcQneLy2yn
+BgEuPLLxLppgXPhljm7whg0ZgYhau6gTea8y4RQWPrEbo7alaQjND+xXigrVk6ZX
+eNCus2X7mnClXhx1rTnCX2V+uxdvtM0VhqQyjHflINF9A0SJgV4FEzEjNq8Q6uHz
+JbXUWTL+BDFo1Ai3Gf7FtHukQwpcApGOuQU8MN6Pa9a3d/zC7CzTxg6MTJz1dPpB
+dXByLBm93hANv9G6C2s8IcYK2yquMcfnoExFwTc4ReYkNgix6oKrcTHLgu21lTZn
+fR/VnRIU
+=ZAv1
 -----END PGP SIGNATURE-----

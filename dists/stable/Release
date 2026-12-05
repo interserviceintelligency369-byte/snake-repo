@@ -3,13 +3,13 @@ Label: Snake OS
 Suite: stable
 Codename: cobra
 Version: 2.0
-Date: Sat, 05 Dec 2026 09:02:45 GMT
+Date: Sat, 05 Dec 2026 09:11:14 GMT
 Architectures: amd64
 Components: main
 Description: Snake OS security repository by Netaford
 MD5Sum:
- 7ab8d81ab74d15616d6d5c745c974d1e 14151 main/binary-amd64/Packages
- 9239599766a922da12c60708b2ddbffc 4706 main/binary-amd64/Packages.gz
+ 5d96e2fc5f8f891ee261b8a2cc8ffadb 14102 main/binary-amd64/Packages
+ c94f53a42c8e220aca9ad8c5158fc808 4709 main/binary-amd64/Packages.gz
 SHA256:
- 09124dd7f6bf3281b167d12931fdf4609eea07588745830b7a537f5cafe464e4 14151 main/binary-amd64/Packages
- 4e5f700c58244f2a73bb03aa77dc78f282944317beab3de8c320afb9f513d1c2 4706 main/binary-amd64/Packages.gz
+ bbe351599163d2a925ce493e50e04db26d072fefcf4be0dba14929ae66f3196a 14102 main/binary-amd64/Packages
+ de7c5475535728b1cd4996cca23ef17607cfd69afaf0579b8f71eff3d57866d5 4709 main/binary-amd64/Packages.gz
