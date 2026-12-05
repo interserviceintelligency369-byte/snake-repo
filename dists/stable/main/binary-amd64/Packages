@@ -1,0 +1,328 @@
+Package: snake-linux-core
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: snakeos-branding (>= 2.0), snakeos-menu (>= 2.0), xfce4-whiskermenu-plugin, xfce4-terminal, sudo
+Filename: pool/main/snake-linux-core_2.0_all.deb
+Size: 804
+MD5sum: 938d072524b943bcb2e45b71e45c83af
+SHA1: 738650dd5e948f1806d244532e6be7e0e5b50192
+SHA256: 38d0339c9a09fce8e0f8f26cd309f90d29502d4e997b33e107183a788b58c539
+Section: metapackages
+Priority: optional
+Description: Snake OS core system
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-linux-default
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: snake-linux-core, snakeos-browsers, snake-tools-information-gathering, snake-tools-vulnerability-analysis, snake-tools-web-application, snake-tools-database-assessment, snake-tools-password-attacks, snake-tools-wireless-attacks, snake-tools-sniffing-spoofing, snake-tools-reverse-engineering, snake-tools-exploitation, snake-tools-post-exploitation, snake-tools-forensics, snake-tools-crypto-stego, snake-tools-social-engineering, snake-tools-reporting, snake-tools-networking, snakeos-tools-extra
+Filename: pool/main/snake-linux-default_2.0_all.deb
+Size: 960
+MD5sum: ddd425a8c43de33452ec257d03f3d528
+SHA1: ab0abc3d25806ce7d1e49c235a6f2879cd421bf6
+SHA256: a95f0412b576c838e1930d6116c6d321103ae9a0a071b6577a9038d27187f79d
+Section: metapackages
+Priority: optional
+Description: Snake OS default (all tool categories + browsers + upstream)
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-crypto-stego
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: steghide
+Recommends: outguess, stegsnow, hashdeep, ssdeep, gnupg, openssl, cryptsetup, ccrypt, stegosuite, zsteg, bruteforce-salted-openssl
+Filename: pool/main/snake-tools-crypto-stego_2.0_all.deb
+Size: 848
+MD5sum: c34f69bf12babe93ee45415360189304
+SHA1: 6387f4997f504fefb371936d2b39e17e50598074
+SHA256: 9efbacc6c640bac33ca29beb0272c9dd8ad316a8688db6ad7e9616162e26013c
+Section: metapackages
+Priority: optional
+Description: Cryptography & Steganography tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-database-assessment
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: sqlmap
+Recommends: mdbtools, sqlite3, default-mysql-client, postgresql-client, sqlitebrowser
+Filename: pool/main/snake-tools-database-assessment_2.0_all.deb
+Size: 812
+MD5sum: 9a1d779850d10e1b026dfd5a3a221b89
+SHA1: 6627b08bdcea8b306a1c7580734e8d9b9669cba1
+SHA256: 229f1fe1ccb6915ac8867b554814cdbdfa560778748342e9536364dc0d845991
+Section: metapackages
+Priority: optional
+Description: Database Assessment tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-exploitation
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: exploitdb
+Recommends: sqlmap, commix, set, armitage, beef-xss, routersploit, msfpc, shellnoob, mimikatz
+Filename: pool/main/snake-tools-exploitation_2.0_all.deb
+Size: 820
+MD5sum: 168deac4bfde8335a03f3ef418fc2869
+SHA1: 1752dd44b78b57bc2a6572a2a500921ccc4a491c
+SHA256: 91948aca68e37e560e2ce00338e7d6427a72395843deee3b3b835f4aee0acd4c
+Section: metapackages
+Priority: optional
+Description: Exploitation tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-forensics
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: testdisk, sleuthkit
+Recommends: binwalk, foremost, bulk-extractor, scalpel, autopsy, gddrescue, extundelete, chkrootkit, rkhunter, exiftool, steghide, outguess, stegsnow, ssdeep, hashdeep, dc3dd, dcfldd, ewf-tools, guymager, pdf-parser, pdfid, galleta, pasco, scrounge-ntfs, recoverjpeg, magicrescue, safecopy, xmount, affuse, chkrootkit
+Filename: pool/main/snake-tools-forensics_2.0_all.deb
+Size: 964
+MD5sum: 8b40f0e39781ba6ed1a4ca6bc04c76d4
+SHA1: b1cec995c59cb19b6696255a2f800a9feae9d687
+SHA256: 1af0150f9e8e15fb3f66e5f3fc3c5bed54d75006a56ec4f8266dfb744059f777
+Section: metapackages
+Priority: optional
+Description: Digital Forensics tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-information-gathering
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: nmap, dnsutils, whois
+Recommends: ndiff, masscan, dnsenum, dnsrecon, dnstracer, dnswalk, dmitry, fierce, theharvester, recon-ng, netdiscover, arp-scan, whatweb, wafw00f, enum4linux, enum4linux-ng, nbtscan, nbtscan-unixwiz, onesixtyone, smbmap, smbclient, sslscan, sslyze, ssldump, hping3, fping, ike-scan, p0f, ldap-utils, snmp, snmpcheck, braa, sipcalc, tcptraceroute, traceroute, mtr-tiny, netmask, arping, ndisc6, host, dnstop, ngrep, netcat-traditional, socat
+Filename: pool/main/snake-tools-information-gathering_2.0_all.deb
+Size: 1028
+MD5sum: 1f55f91609ff4b765446105624862a0f
+SHA1: 4b57d7757b21a66eef00b621fe87bc311e806b6c
+SHA256: f0e15708d256026f8adc68a48a11318c24c18ae483544ff99ac741eb5b5ba14b
+Section: metapackages
+Priority: optional
+Description: Information Gathering tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-networking
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: net-tools, iproute2
+Recommends: tor, torbrowser-launcher, proxychains4, openvpn, wireguard, sshuttle, redsocks, tinyproxy, privoxy, i2p, netcat-traditional, ncat, socat, stunnel4, macchanger, bridge-utils, ethtool, nethogs, iftop, iptraf-ng, vnstat
+Filename: pool/main/snake-tools-networking_2.0_all.deb
+Size: 920
+MD5sum: 63ab3352529f8ee0f58681350cb89f04
+SHA1: 394841e95b6e180ee41ef6bb676e6db5cfbaa6d5
+SHA256: 302a084a5aa4a890ed226af232ea77f4bb4bd129ee754c6704b57d213c6bd7ad
+Section: metapackages
+Priority: optional
+Description: Networking & Anonymity tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-password-attacks
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: hydra, john
+Recommends: hashcat, hashid, medusa, ncrack, patator, crunch, cewl, ophcrack, ophcrack-cli, chntpw, fcrackzip, pdfcrack, rarcrack, samdump2, cmospwd, truecrack, hash-identifier, wordlists, seclists, rsmangler, thc-pptp-bruter, hashcat-data
+Filename: pool/main/snake-tools-password-attacks_2.0_all.deb
+Size: 908
+MD5sum: f5445cfd1289f2ad61adc2327cf093b6
+SHA1: 53fb02504bedf84a0046fbef4ac9a7185f732b4b
+SHA256: e8f9cf783843f52a498e07157aabf5f4221194b38f655f7ca69f39ea6e00ab76
+Section: metapackages
+Priority: optional
+Description: Password Attack tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-post-exploitation
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: proxychains4
+Recommends: macchanger, weevely, powersploit, nishang, mimikatz, backdoor-factory, dbd, sbd, webshells, laudanum, pwncat
+Filename: pool/main/snake-tools-post-exploitation_2.0_all.deb
+Size: 852
+MD5sum: d72437bda4d281544052eedaca1d37e4
+SHA1: d34ce76e59c1f1ef751eadc09b9627b7657921de
+SHA256: 26b98b81307848cebbae98261bea0750d3280130e7de7485082974f4887734bc
+Section: metapackages
+Priority: optional
+Description: Post Exploitation tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-reporting
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Recommends: cherrytree, keepnote, pipal, faraday, metagoofil, dradis, magictree
+Filename: pool/main/snake-tools-reporting_2.0_all.deb
+Size: 800
+MD5sum: bb3c4585cc2376fe646ae86336c34165
+SHA1: 363f8d03b0aa8da994fd4586373c40383c953c34
+SHA256: e21701fca7c93dd7c00c8e5dc415f65accdc72db118af3a94f98fdde86579172
+Section: metapackages
+Priority: optional
+Description: Reporting tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-reverse-engineering
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: gdb
+Recommends: radare2, yara, nasm, ltrace, strace, binutils, valgrind, apktool, dex2jar, jd-gui, edb-debugger, flasm, clang, bytecode-viewer
+Filename: pool/main/snake-tools-reverse-engineering_2.0_all.deb
+Size: 860
+MD5sum: 08df51fdade5f8e5783afcb0d2313dc7
+SHA1: 985f1514d66d7d9adacfc6c09fa515ab87db2373
+SHA256: f7ae2bb69c5759622fdef2fce13fd381967ead081564b3be0ae68899336397e0
+Section: metapackages
+Priority: optional
+Description: Reverse Engineering tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-sniffing-spoofing
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: tcpdump
+Recommends: wireshark, tshark, ettercap-graphical, ettercap-common, bettercap, mitmproxy, dsniff, netsniff-ng, tcpflow, tcpreplay, driftnet, arpwatch, ngrep, macchanger, sslsplit, yersinia, responder, hamster-sidejack, ferret-sidejack
+Filename: pool/main/snake-tools-sniffing-spoofing_2.0_all.deb
+Size: 908
+MD5sum: acd469db7acff7e388dfe32ee627f0c6
+SHA1: cdc923980d5f3c7f8844282f9b45010ecafa1529
+SHA256: 614e0fb78bc8f2f2ce502e2c7f94d87bd23b0e2b3e7204cdac91f07c615fc47e
+Section: metapackages
+Priority: optional
+Description: Sniffing & Spoofing tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-social-engineering
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Recommends: set, maltego, king-phisher, gophish, sptoolkit, backdoor-factory
+Filename: pool/main/snake-tools-social-engineering_2.0_all.deb
+Size: 808
+MD5sum: 231817edc0cdeecf51c1ddd409cb4dbb
+SHA1: a35d24fd6ac681464f9c5648defefaf00f12a900
+SHA256: b39a880616582788d3d45899282ddac1b057b073e05e1d22d163e724a36f56ee
+Section: metapackages
+Priority: optional
+Description: Social Engineering tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-vulnerability-analysis
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: nikto
+Recommends: legion, lynis, wapiti, nmap, unix-privesc-check, tiger, openscap-scanner, debsecan
+Filename: pool/main/snake-tools-vulnerability-analysis_2.0_all.deb
+Size: 832
+MD5sum: 1af552c9c847c64f9422fae080fb9322
+SHA1: 5af25f02daac1aa5a53d593a38323309e549dbcb
+SHA256: d7a3fc39c62ace4ba335fcb4441e774217113b546e891a212c6801731ed1d075
+Section: metapackages
+Priority: optional
+Description: Vulnerability Analysis tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-web-application
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: dirb
+Recommends: gobuster, wfuzz, skipfish, davtest, cadaver, wapiti, sqlmap, commix, whatweb, nikto, whatweb, joomscan, wpscan, xsser, dirbuster, cutycapt, padbuster
+Filename: pool/main/snake-tools-web-application_2.0_all.deb
+Size: 864
+MD5sum: c63a691f7ad64a412c50880bd83da5fa
+SHA1: 184207d1c375ff45079d10b1fdf2f1664e7b2248
+SHA256: c81a771809cd237fc1f65defa734162da053aac835b6b6a10c0cc7362842da77
+Section: metapackages
+Priority: optional
+Description: Web Application analysis tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snake-tools-wireless-attacks
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: aircrack-ng, iw, wireless-tools
+Recommends: reaver, bully, wifite, kismet, pixiewps, mdk3, mdk4, hostapd, cowpatty, pyrit, hcxtools, hcxdumptool, mfoc, mfcuk, libnfc-bin, rfkill, macchanger, fern-wifi-cracker, wifiphisher, bettercap, airgraph-ng
+Filename: pool/main/snake-tools-wireless-attacks_2.0_all.deb
+Size: 912
+MD5sum: 1ae8436f5d1aeca90af70e49347154d7
+SHA1: e3d683185bd96f3e3c3d1d3c9222e1b9e3f53211
+SHA256: 9f4c0322c65f90c699c2cd5ce2a29f4cd77ae39a12ed4d4ccaf4ffafe28e6655
+Section: metapackages
+Priority: optional
+Description: Wireless Attack tools
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snakeos-branding
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Filename: pool/main/snakeos-branding_2.0_all.deb
+Size: 2007720
+MD5sum: a1412037f256fb798762b8c4dcdcdded
+SHA1: a5009276c5c8b86dcf8042ea9c10a412b6f849fc
+SHA256: 8a9c94b01256c43ceea4c353f1e3093ce2f1ef68cde2cd064dfa3d4af04f7be9
+Section: misc
+Priority: optional
+Description: Snake OS branding: cobra wallpapers, PY SNAKE boot splash, OS identity, GRUB
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snakeos-browsers
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: firefox-esr, torbrowser-launcher
+Recommends: chromium
+Filename: pool/main/snakeos-browsers_2.0_all.deb
+Size: 792
+MD5sum: ddd1c0fa9da3208aefd66f3ad8a27794
+SHA1: 409adfcb18ce6ec70fc9de9ce95ab8d92b9e5bb8
+SHA256: 9eac98433413088771a23a76b29565abe71ab929bc512862c0a4353d5e611ab5
+Section: web
+Priority: optional
+Description: Snake OS web browsers: Firefox ESR + Tor Browser launcher
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snakeos-menu
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: python3
+Filename: pool/main/snakeos-menu_2.0_all.deb
+Size: 4108
+MD5sum: 4e7a68f6853d65397cafa7cab06d8782
+SHA1: 57672d124dc51a6c3ffc78172e854c8cc661c565
+SHA256: 097f620f9bba575ad4f495355a88a7341de279a44f8cd162fe0a001c354b59a2
+Section: misc
+Priority: optional
+Description: Snake OS Kali-style categorized security menu (16 categories)
+ Part of Snake OS - a professional security distribution by Netaford.
+
+Package: snakeos-tools-extra
+Version: 2.0
+Architecture: all
+Maintainer: Snake OS <snakeos@netaford.pk>
+Depends: golang-go, python3-pip, pipx, ruby, ruby-dev, git, curl, build-essential
+Filename: pool/main/snakeos-tools-extra_2.0_all.deb
+Size: 1780
+MD5sum: 0d3a8037d75a6d0596c8f3ed85941584
+SHA1: 11bb4b9b4b2e38b6cbc67270d0019675b711f9c1
+SHA256: ae012e57f1a6cbe9a0e4aeffdc470412b37de059ec049e2d79edbcf93e5dc910
+Section: metapackages
+Priority: optional
+Description: Snake OS extra upstream tools (nuclei, subfinder, wpscan, impacket, netexec, metasploit...)
+ Part of Snake OS - a professional security distribution by Netaford.
+
